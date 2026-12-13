@@ -30,6 +30,10 @@ I build low-level, networked, and security-focused software across C, C++, Pytho
 - [Song Recommendation](https://github.com/robert-csu/Song-Recommendation)  
   Java CLI for analyzing song ratings and generating seed-based recommendations and playlists.
 
-## Technologies
+## Languages & Markup
 
-`C` `C++` `Python` `Java` `HTML` `UDP` `POSIX` `Networking` `Cybersecurity` `Embedded Systems`
+`C` `C++` `Python` `Java` `HTML`
+
+## Tools & Platforms
+
+`Django` `Docker` `Pico SDK` `KiCad` `Arduino` `Firebase` `Gradle` `JUnit` `GitHub Actions`
