@@ -24,11 +24,11 @@ I build low-level, networked, and security-focused software across C, C++, Pytho
 - [SegFault Secure Course Portal](https://github.com/robert-csu/SegFault-secure-course-portal)  
   A Python-based course portal developed with security considerations.
 
+- [Wind Turbine](https://github.com/robert-csu/Wind-Turbine)  
+  Arduino/C++ smart-turbine model with a web page showing predicted and actual power output.
+
 - [Song Recommendation](https://github.com/robert-csu/Song-Recommendation)  
   A Java command-line application for generating personalized music recommendations.
-
-- [Goochems Website](https://github.com/robert-csu/goochems_website)  
-  HTML-based website project.
 
 ## Technologies
 
