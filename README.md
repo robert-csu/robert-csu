@@ -2,10 +2,10 @@
 
 I build low-level, networked, and security-focused software across C, C++, Python, Java, and embedded systems.
 
-## Current Focus
+## Areas of Interest
 
 - Network security and fault-tolerant systems
-- Resource-efficient malware detection
+- Lightweight malware detection on routers and edge devices
 - Cybersecurity and adversarial testing
 - C/C++ systems programming
 - Embedded and edge-device development
@@ -16,19 +16,19 @@ I build low-level, networked, and security-focused software across C, C++, Pytho
   UDP filtering, heartbeat monitoring, checkpointing, and standby failover in C.
 
 - [FPV Drone Detector](https://github.com/robert-csu/fpv-drone-detector)  
-  C-based drone detection project.
+  C-based prototype exploring signal-based FPV drone detection.
 
 - [Pebble Wrestlers Security Assessment](https://github.com/robert-csu/pebble-wrestlers-security-assessment)  
-  Security assessment focused on session-management implementation.
+  Security assessment with test evidence for authentication, session handling, and access control.
 
 - [SegFault Secure Course Portal](https://github.com/robert-csu/SegFault-secure-course-portal)  
-  A Python-based course portal developed with security considerations.
+  Python course portal project documenting authentication, session controls, and security limitations.
 
 - [Wind Turbine](https://github.com/robert-csu/Wind-Turbine)  
-  Arduino/C++ smart-turbine model with a web page showing predicted and actual power output.
+  Arduino Mega 2560 turbine model with a web dashboard for sensor readings and estimated output.
 
 - [Song Recommendation](https://github.com/robert-csu/Song-Recommendation)  
-  A Java command-line application for generating personalized music recommendations.
+  Java CLI for analyzing song ratings and generating seed-based recommendations and playlists.
 
 ## Technologies
 
