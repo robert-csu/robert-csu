@@ -37,10 +37,10 @@ I build low-level, networked, and security-focused software across C, C++, Pytho
 
 ## Tools & Platforms
 
-**Cloud & web:** `AWS` `AWS Lambda` `API Gateway` `Amazon Cognito` `DynamoDB` `Amazon S3` `AWS Systems Manager` `AWS SageMaker` `AWS Amplify` `React` `Vite` `Node.js` `npm` `Google Maps Platform` `Google Places API` `Firebase` `Firebase Admin` `Supabase` `Django` `FastAPI` `Uvicorn` `Docker` `Docker Compose`
+**Cloud & web:** `AWS` `AWS Lambda` `API Gateway` `Amazon Cognito` `DynamoDB` `Amazon S3` `AWS Systems Manager` `AWS SageMaker` `AWS Amplify` `React` `Vite` `Node.js` `npm` `Google Maps Platform` `Google Places API` `Open-Meteo API` `Firebase` `Firebase Admin` `Supabase` `Django` `FastAPI` `Uvicorn` `Docker` `Docker Compose`
 
 **Embedded & systems:** `Arduino` `Arduino CLI` `Raspberry Pi Pico SDK` `KiCad` `CMake` `Make` `GCC` `Linux` `WSL` `pyserial`
 
 **Data & computer vision:** `OpenCV` `NumPy` `Ultralytics YOLO` `Supervision` `Shapely` `Jupyter Notebook` `NASA Earthdata / HLS` `NASA Daymet` `USDA NASS`
 
-**Development & testing:** `Git` `GitHub Actions` `GitHub Pages` `pytest` `Gradle` `JUnit` `Open-Meteo API`
+**Development & testing:** `Git` `GitHub Actions` `GitHub Pages` `pytest` `Gradle` `JUnit`
