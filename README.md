@@ -31,9 +31,6 @@ I build low-level, networked, and security-focused software across C, C++, Pytho
 - [Wind Turbine](https://github.com/robert-csu/Wind-Turbine)  
   Arduino Mega 2560 turbine model with a web dashboard for sensor readings and estimated output.
 
-- [Song Recommendation](https://github.com/robert-csu/Song-Recommendation)  
-  Java CLI for analyzing song ratings and generating seed-based recommendations and playlists.
-
 ## Languages & Markup
 
 `C` `C++` `Python` `Java` `Jupyter Notebook` `TypeScript` `JavaScript` `HTML` `CSS` `Shell`
