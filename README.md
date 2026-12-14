@@ -33,14 +33,16 @@ I build low-level, networked, and security-focused software across C, C++, Pytho
 
 ## Languages & Markup
 
-`C` `C++` `Python` `Java` `Jupyter Notebook` `TypeScript` `JavaScript` `HTML` `CSS` `Shell`
+`C` `C++` `Python` `Java` `TypeScript` `JavaScript` `HTML` `CSS` `Shell`
 
 ## Tools & Platforms
 
-**Cloud & web:** `AWS` `AWS Lambda` `API Gateway` `Amazon Cognito` `DynamoDB` `Amazon S3` `AWS Systems Manager` `AWS SageMaker` `AWS Amplify` `React` `Vite` `Node.js` `npm` `Google Maps Platform` `Google Places API` `Open-Meteo API` `Firebase` `Firebase Admin` `Supabase` `Django` `FastAPI` `Uvicorn` `Docker` `Docker Compose`
+Security: `Kali Linux` `Wireshark` `Nmap` `Metasploit` `Trivy` `iptables` `VirtualBox`
 
-**Embedded & systems:** `Arduino` `Arduino CLI` `Raspberry Pi Pico SDK` `KiCad` `CMake` `Make` `GCC` `Linux` `WSL` `pyserial`
+Cloud & web: `AWS Lambda` `API Gateway` `Amazon Cognito` `DynamoDB` `Amazon S3` `AWS Systems Manager Parameter Store` `Amazon SageMaker` `AWS Amplify` `React` `Vite` `Node.js` `npm` `Google Places API` `Open-Meteo API` `Firebase` `Django` `Flask` `FastAPI` `MongoDB` `Docker` `Docker Compose`
 
-**Data & computer vision:** `OpenCV` `NumPy` `Ultralytics YOLO` `Supervision` `Shapely` `Jupyter Notebook` `NASA Earthdata / HLS` `NASA Daymet` `USDA NASS`
+Embedded & systems: `Raspberry Pi Pico SDK` `Raspberry Pi` `Arduino` `Arduino CLI` `KiCad` `CMake` `Make` `GCC` `Linux` `WSL` `pyserial`
 
-**Development & testing:** `Git` `GitHub Actions` `GitHub Pages` `pytest` `Gradle` `JUnit`
+Data & computer vision: `PyTorch` `RF-DETR` `Ultralytics` `OpenCV` `NumPy` `pandas` `scikit-learn` `rasterio` `Shapely` `Jupyter Notebook` `NASA Earthdata / HLS` `USDA NASS`
+
+Development & testing: `Git` `GitHub Actions` `GitHub Pages` `Maven` `Gradle` `JUnit` `Selenium` `JaCoCo` `PIT` `PMD` `SpotBugs` `cppcheck` `AddressSanitizer` `Valgrind` `libFuzzer` `Postman`
