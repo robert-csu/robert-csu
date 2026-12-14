@@ -13,9 +13,6 @@ I build low-level, networked, and security-focused software across C, C++, Pytho
 
 ## Featured Projects
 
-- [Dibs](https://github.com/robert-csu/restaurant-reservation-app)  
-  Personalized restaurant discovery app with React, AWS Cognito and Lambda, DynamoDB, and Google Places.
-
 - [Corn Yield Predictor](https://github.com/robert-csu/corn-yield-predictor)  
   CSU Hackathon 2026 project forecasting state-level corn yields with satellite imagery, weather data, and Jupyter/Python workflows.
 
@@ -40,4 +37,10 @@ I build low-level, networked, and security-focused software across C, C++, Pytho
 
 ## Tools & Platforms
 
-`Django` `Docker` `Pico SDK` `KiCad` `Arduino` `Firebase` `Gradle` `JUnit` `GitHub Actions`
+**Cloud & web:** `AWS` `AWS Lambda` `API Gateway` `Amazon Cognito` `DynamoDB` `Amazon S3` `AWS Systems Manager` `AWS SageMaker` `AWS Amplify` `React` `Vite` `Node.js` `npm` `Google Maps Platform` `Google Places API` `Firebase` `Firebase Admin` `Supabase` `Django` `FastAPI` `Uvicorn` `Docker` `Docker Compose`
+
+**Embedded & systems:** `Arduino` `Arduino CLI` `Raspberry Pi Pico SDK` `KiCad` `CMake` `Make` `GCC` `Linux` `WSL` `pyserial`
+
+**Data & computer vision:** `OpenCV` `NumPy` `Ultralytics YOLO` `Supervision` `Shapely` `Jupyter Notebook` `NASA Earthdata / HLS` `NASA Daymet` `USDA NASS`
+
+**Development & testing:** `Git` `GitHub Actions` `GitHub Pages` `pytest` `Gradle` `JUnit` `Open-Meteo API`
