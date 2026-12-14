@@ -1,6 +1,6 @@
 # Computer Science Student | Systems, Networking & Cybersecurity
 
-I build low-level, networked, and security-focused software across C, C++, Python, Java, and embedded systems.
+I build low-level, networked, and security-focused software across C, C++, Python, Java, TypeScript, and embedded systems.
 
 ## Areas of Interest
 
@@ -9,8 +9,12 @@ I build low-level, networked, and security-focused software across C, C++, Pytho
 - Cybersecurity and adversarial testing
 - C/C++ systems programming
 - Embedded and edge-device development
+- Data and satellite imagery analysis
 
 ## Featured Projects
+
+- [Corn Yield Predictor](https://github.com/robert-csu/corn-yield-predictor)  
+  CSU Hackathon 2026 project forecasting state-level corn yields with satellite imagery, weather data, and Jupyter/Python workflows.
 
 - [UDP Sentinel](https://github.com/robert-csu/udp-sentinel)  
   UDP filtering, heartbeat monitoring, checkpointing, and standby failover in C.
@@ -32,7 +36,7 @@ I build low-level, networked, and security-focused software across C, C++, Pytho
 
 ## Languages & Markup
 
-`C` `C++` `Python` `Java` `HTML`
+`C` `C++` `Python` `Java` `Jupyter Notebook` `TypeScript` `JavaScript` `HTML` `CSS` `Shell`
 
 ## Tools & Platforms
 
