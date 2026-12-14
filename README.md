@@ -13,6 +13,9 @@ I build low-level, networked, and security-focused software across C, C++, Pytho
 
 ## Featured Projects
 
+- [Dibs](https://github.com/robert-csu/restaurant-reservation-app)  
+  Personalized restaurant discovery app with React, AWS Cognito and Lambda, DynamoDB, and Google Places.
+
 - [Corn Yield Predictor](https://github.com/robert-csu/corn-yield-predictor)  
   CSU Hackathon 2026 project forecasting state-level corn yields with satellite imagery, weather data, and Jupyter/Python workflows.
 
